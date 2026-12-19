@@ -1,0 +1,9 @@
+ Volume in drive C is Windows
+ Volume Serial Number is 3249-6EBE
+
+ Directory of C:\Myproject
+
+12/19/2026  02:52 PM    <DIR>          .
+12/19/2026  02:52 PM                 0 test1.txt
+               1 File(s)              0 bytes
+               1 Dir(s)  372,276,998,144 bytes free
